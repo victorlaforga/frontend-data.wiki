@@ -14,3 +14,6 @@ Gewerkt
 - D3 bar chart veranderd omdat
 - Images erin gezet
 - Style veranderd naar kinder
+- Gekozen voor picture zien when click omdat alle foto's niet gelijk zijn gemaakt/geschaald.
+- Speelgoed van huidige tijd heb ik er wel in gedaan omdat ik die images zelf kan kiezen (zonder achtergrond, duidelijke foto etc.)
+- Verrasingselement voor de kids, ipv dat ze alle images in een keer te zien krijgen.
