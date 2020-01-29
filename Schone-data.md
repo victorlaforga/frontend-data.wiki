@@ -48,6 +48,9 @@ export const cleanData = lengthObjects.map(size => {
 
 Na de functie cleanData heb ik dus een array met allemaal strings en daar binnen in zitten cijfers. Deze strings moet ik omzetten in numbers, dat doe ik in de eerste regel. Vervolgens map ik weer binnen de dataArray om hieruit de titel, foto, & regioNaam te halen, en die in een nieuwe array stoppen.
 
+
+### Nieuwe array
+
 Daarna heb ik 2 functies in de comments gezet omdat ik in de stappen erna de array met alle lengtes mee geef als object property. En als ik die functies toepas, dan zijn er 200 waardes/numbers weg, waardoor ik ze niet meer kan koppelen aan de nieuwe array met regio, titel en afbeelding. Vandaar dat ik deze functies nog buiten heb gelaten. Een oplossing hiervoor is om het vanuit de restOfDataWithSize te doen.
 
 De functies in de comments verwijderen alle waardes die kleiner zijn dan 3cm of ```NaN``` zijn. 
@@ -85,5 +88,7 @@ export const restOfDataWithSize = restOfData;
 
 ```
 Ik map eerst door de array om vervolgens alleen de lengte's in een string te krijgen. Daarna vervang ik size door mijn 'standaard' replace functies: zoals to lowercase, replace everything between () & verwijder bepaalde characters.
+
+### Loop
 
 Onderaan heb ik nog een for loop die ervoor zorgt dat alle numbers van dataIntoNumber als property size worden meegeven per object. Hierdoor krijgt elk object een size (wat dus de opgeschoonde data is).
