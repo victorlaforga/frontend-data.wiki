@@ -1,11 +1,5 @@
-# D3
-![](https://user-images.githubusercontent.com/37700441/68938216-2ed29000-079e-11ea-96cf-82ac3e3cd31d.png)
 
-D3 is een javascript library die je helpt om data in HTML en CSS te implementeren. Het is ontwikkeld door 3 personen: Michael Bostock, Jeffrey Heer, Vadim Ogievetsky. Het zijn alle 3 software engineers die zich bezig houden met data & visualisaties daar om heen. Eerste release was in 2011. Op dit moment is hun laatste update 2/3 maanden geleden, dus het wordt wel bijgehouden.
-
-_Bron: https://nl.wikipedia.org/wiki/D3.js_
-
-## Mijn D3 visualisatie
+# Mijn D3 visualisatie
 
 Hieronder is mijn D3 visualisatie te zien in code. Elke keer data ik append gebruik wordt er daarbinnen een nieuw object gemaakt. 
 
