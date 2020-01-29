@@ -251,3 +251,50 @@ let currentContinent = this.value;
     }
     newdata = sort(data);
 ```
+
+#### Exit & remove
+In dit stukje code schrijven we eerst newdata over, de data die uit de functie komt (sort(data)). Daarna maken we een nieuwe variable aan genaamd rectangles, aan deze rectangles geven we de newdata mee, ipv de oude data.
+Vervolgens worden alle rectangles die niet uit de sort functie komen verwijderd door middel van de exit() en remove() methodes.
+
+#### Merge
+Daaronder wordt een weer een nieuwe variable gemaakt genaamd rectangleEnter, hier wordt weer de newdata teruggezet door middel van enter. Vervolgens wordt rectangleEnter gemerged met rectangles om 2 array's samen te voegen tot 1. Dit onderdeel heb ik samen met Chazz gemaakt.
+```javascript
+newdata = sort(data);
+    
+    let rectangles = svg
+      .selectAll("rect")
+      .data(newdata);
+
+    rectangles.exit()
+      .remove();
+
+    let rectangleEnter = rectangles.enter(); 
+
+    rectangleEnter.append("rect").merge(rectangles)
+    .attr("class", "bar")
+```
+
+### Text 
+Hieronder gebeurt hetzelfde als wat ik met de rechthoeken doe.
+```javascript
+let text = svg
+      .selectAll("text")
+      .data(newdata)
+
+    text.exit().remove();
+
+    let textEnter = text.enter()
+
+    textEnter.append("text")
+```
+
+### Event listener
+In dit stukje code selecteer ik beide knoppen & options en geef ik ze de update functie mee bij het selecteren van een optie of klikken op een knop.
+
+```javascript
+document.getElementById("lowToHigh").addEventListener("click", update);
+  const options = document.querySelector('#option');
+  options.addEventListener('change', update);
+
+  document.getElementById("highToLow").addEventListener("click", update);
+```
