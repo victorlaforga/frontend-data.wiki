@@ -1,6 +1,6 @@
 # Wat heb ik verbeterd ten opzichte van vorige keer?
 
-* Frontend-data heb ik vorige keer niet gedaan omdat ik echt geen plezier had in D3 en weinig motivatie overhad, het kwartje viel ook telkens niet en ik had het erg druk gehad met nachtdiensten in de laatste 1/2 weken.
+* Frontend-data heb ik vorige keer niet gedaan omdat ik weinig plezier had in D3 en weinig motivatie overhad in de laatste 1-2 weken. Ook had ik het erg druk met nachtdiensten die week.
 
 ## Feedback van Danny na FP
 
